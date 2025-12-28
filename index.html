@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF.js Viewer - 日本語表示サンプル / Local File Support</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="toolbar">
+        <div class="toolbar-left">
+            <!-- ファイル選択ボタン -->
+            <button id="open-file" class="nav-btn" title="ファイルを開く">
+                <i class="material-icons">folder_open</i>
+            </button>
+            <input type="file" id="file-input" accept="application/pdf" style="display: none;">
+
+            <div class="vertical-divider"></div>
+
+            <button id="prev" class="nav-btn"><i class="material-icons">chevron_left</i></button>
+            <input type="number" id="page-num" value="1" min="1">
+            <span class="page-total">/ <span id="page-count">0</span></span>
+            <button id="next" class="nav-btn"><i class="material-icons">chevron_right</i></button>
+        </div>
+
+        <div class="toolbar-center">
+            <span id="file-name">ファイルを読み込んでください</span>
+        </div>
+
+        <div class="toolbar-right">
+            <button id="zoom-out" class="nav-btn"><i class="material-icons">remove</i></button>
+            <span id="zoom-percent">100%</span>
+            <button id="zoom-in" class="nav-btn"><i class="material-icons">add</i></button>
+            <button id="download" class="nav-btn"><i class="material-icons">download</i></button>
+        </div>
+    </header>
+
+    <main id="viewerContainer">
+        <div id="pdf-viewer">
+            <canvas id="the-canvas"></canvas>
+        </div>
+    </main>
+
+    <script type="module" src="main.js"></script>
+</body>
+
+</html><!-- Copyright (c) 2025 YA-androidapp(https://github.com/yzkn) All rights reserved. -->

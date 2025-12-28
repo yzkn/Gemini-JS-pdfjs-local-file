@@ -1,0 +1,82 @@
+/* Copyright (c) 2025 YA-androidapp(https: //github.com/yzkn) All rights reserved. */
+
+:root {
+    --toolbar-bg: #323639;
+    --viewer-bg: #525659;
+    --text-color: #f1f1f1;
+    --input-bg: #1a1c1e;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: var(--viewer-bg);
+    overflow: hidden;
+}
+
+.toolbar {
+    height: 48px;
+    background-color: var(--toolbar-bg);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    color: var(--text-color);
+    z-index: 100;
+}
+
+.toolbar-left,
+.toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.vertical-divider {
+    width: 1px;
+    height: 24px;
+    background-color: #555;
+    margin: 0 8px;
+}
+
+.nav-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-color);
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    border-radius: 2px;
+}
+
+.nav-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+input[type="number"] {
+    background: var(--input-bg);
+    border: 1px solid #555;
+    color: white;
+    width: 40px;
+    text-align: right;
+}
+
+#viewerContainer {
+    height: calc(100vh - 48px);
+    overflow: auto;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+#pdf-viewer {
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    background-color: white;
+}
+
+#file-name {
+    font-size: 14px;
+    color: #ccc;
+}
